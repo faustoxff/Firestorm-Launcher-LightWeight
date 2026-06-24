@@ -1,0 +1,28 @@
+# This repo only hosts Releases (the AppImage). The source is intentionally
+# NOT published — everything except the README is ignored so it can't be
+# pushed by accident.
+
+# Source / app (kept off GitHub on purpose)
+core/
+ui/
+main.py
+build/
+data/
+assets/
+docs/
+requirements.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build artifacts & packaged outputs
+dist/
+vendor/
+*.AppImage
+*.tar.gz
+
+# Local config / logs
+*.log
