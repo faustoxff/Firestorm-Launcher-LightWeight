@@ -1,7 +1,7 @@
 # Firestorm Launcher — LightWeight
 
 A fast, native **Linux** launcher for the **Firestorm** World of Warcraft
-private server (*The War Within* 11.2.5). Sign in, install/verify the client,
+private server (*Midnight* 12.0.7). Sign in, install/update/verify the client,
 manage addons and play through Proton — no Windows VM needed.
 
 ## Download
@@ -16,18 +16,24 @@ page, extract it, and double-click the `.AppImage` inside.
 ## Requirements
 
 - A modern 64-bit Linux distro (CachyOS, Nobara, Arch, Fedora, Ubuntu, Mint…).
-- A **Proton GE** build in `~/.steam/root/compatibilitytools.d/` (or `wine`) to
-  launch the game.
-- About **120 GB** free disk space for the client.
+- About **130 GB** free disk space for a fresh Midnight install, or about
+  **30 GB** to update an existing The War Within client in place.
+- Wine (system `wine`) and a **Proton GE** build in
+  `~/.steam/root/compatibilitytools.d/`. GE-Proton **10.x** is
+  recommended: GE-Proton 11.x crashes Midnight on startup in testing.
 
 ## Features
 
 - Native **Cloudflare Turnstile** sign-in
-- Install / update / verify / repair the client — parallel, resumable downloads
+- Install / update / verify the Midnight client — parallel, resumable, md5-checked
+  downloads; updates an existing The War Within install in place
 - **"Already installed?"** — point it at an existing install, no re-download
 - Live news, realm status and online players
 - Load addons from `.zip` files in one click
-- Launches via Proton GE (auto-selected) with the right GPU tuning
+- Launches via Proton GE (a build that works is auto-selected) with GPU tuning,
+  GameMode and faster-startup defaults
+- Compares your game data with the server and downloads only what is missing
+- Verify and Deep check for the game data
 - Minimises to the system tray while you play
 - Auto-updates itself
 

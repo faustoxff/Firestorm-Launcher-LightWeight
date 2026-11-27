@@ -10,6 +10,7 @@ build/
 data/
 assets/
 docs/
+tests/
 requirements.txt
 
 # Python
